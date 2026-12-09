@@ -135,3 +135,7 @@ Los temas se irán incorporando progresivamente, incluyendo:
 Systems Engineering Student
 
 [GitHub](https://github.com/miguelperezdev)
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
