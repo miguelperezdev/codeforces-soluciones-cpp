@@ -136,6 +136,6 @@ Systems Engineering Student
 
 [GitHub](https://github.com/miguelperezdev)
 
-## Licencia
+## License
 
-Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
